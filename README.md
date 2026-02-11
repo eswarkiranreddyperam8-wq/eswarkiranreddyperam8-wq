@@ -58,10 +58,10 @@ Handles billing and customer records.
 
 ## 🌐 Connect With Me
 
-- 📧 Email: sreetejacherakucherla@gmail.com
-- 💼 LinkedIn: https://www.linkedin.com/in/sreeteja-reddy
-- 🐙 GitHub: https://github.com/Sreeteja1324
+- 📧 Email: eswarkiranreddyperam8@gmail.com
+- 💼 LinkedIn: https://www.linkedin.com/in/eswar-kiran-reddy-peram-9576272ba?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app
+- 🐙 GitHub: https://github.com/eswarkiranreddyperam8-wq
 
 ---
 
-⭐️ From [Sreeteja1324](https://github.com/eswarkiranreddyperam8-wq)
+⭐️ From [Eswar Kiran Reddy](https://github.com/eswarkiranreddyperam8-wq)
